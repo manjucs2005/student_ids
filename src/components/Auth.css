@@ -1,0 +1,318 @@
+/* Wrap everything under .auth-page so NOTHING leaks globally */
+.auth-page {
+  min-height: 100vh;
+  width: 100%;
+  background: linear-gradient(135deg, #004b93, #012242);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 20px;
+}
+
+/* ===========================
+   CARD CONTAINER
+=========================== */
+.auth-page .auth-card {
+  width: 420px;
+  background: rgba(255, 255, 255, 0.09);
+  backdrop-filter: blur(14px);
+  border-radius: 18px;
+  padding: 30px 35px;
+  box-shadow: 0 12px 40px rgba(0, 0, 0, 0.25);
+  border: 1px solid rgba(255, 255, 255, 0.15);
+  text-align: center;
+  color: #fff;
+  animation: fadeIn 0.8s ease;
+}
+
+/* Animation */
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(20px); }
+  to   { opacity: 1; transform: translateY(0); }
+}
+
+/* ===========================
+   HEADER
+=========================== */
+.auth-page .auth-header h1 {
+  font-size: 26px;
+  font-weight: 700;
+  margin-bottom: 5px;
+}
+
+.auth-page .logo-large {
+  font-size: 48px;
+  margin-bottom: 10px;
+}
+
+/* ===========================
+   FORM
+=========================== */
+.auth-page .auth-form {
+  width: 100%;
+  margin-top: 20px;
+  text-align: left;
+}
+
+.auth-page .auth-form-group {
+  margin-bottom: 18px;
+}
+
+.auth-page .auth-form-group label {
+  font-size: 14px;
+  margin-bottom: 6px;
+  display: block;
+  color: #e0e7ff;
+  font-weight: 600;
+}
+
+.auth-page .auth-form-group input,
+.auth-page .auth-form-group select {
+  width: 100%;
+  padding: 12px;
+  background: rgba(255, 255, 255, 0.15);
+  border: 1px solid rgba(255, 255, 255, 0.25);
+  color: #fff;
+  border-radius: 8px;
+  font-size: 15px;
+  transition: 0.25s ease;
+}
+
+/* Focus */
+.auth-page .auth-form-group input:focus,
+.auth-page .auth-form-group select:focus {
+  border-color: #00d9ff;
+  box-shadow: 0 0 6px rgba(0, 217, 255, 0.6);
+}
+
+/* ===========================
+   BUTTONS
+=========================== */
+.auth-page .auth-btn {
+  width: 100%;
+  padding: 12px;
+  background: #00b4ff;
+  border: none;
+  color: white;
+  font-size: 17px;
+  font-weight: 600;
+  border-radius: 8px;
+  cursor: pointer;
+  margin-top: 10px;
+  transition: 0.25s ease;
+}
+
+.auth-page .auth-btn:hover {
+  background: #0091d6;
+}
+
+.auth-page .auth-secondary-btn {
+  width: 100%;
+  margin-top: 10px;
+  padding: 11px;
+  background: transparent;
+  border: 1px solid #e0e7ff;
+  border-radius: 8px;
+  color: #e0e7ff;
+  font-weight: 600;
+  cursor: pointer;
+  transition: 0.25s ease;
+}
+
+.auth-page .auth-secondary-btn:hover {
+  background: rgba(255, 255, 255, 0.15);
+}
+
+/* ===========================
+   FOOTER LINKS
+=========================== */
+.auth-page .auth-footer {
+  text-align: center;
+  margin-top: 16px;
+  color: #e0e7ff;
+}
+
+.auth-page .auth-footer a {
+  color: #00e5ff;
+  font-weight: 600;
+  text-decoration: underline;
+  transition: 0.25s;
+}
+
+.auth-page .auth-footer a:hover {
+  color: #74faff;
+}
+
+/* ===========================
+   ERROR MESSAGE
+=========================== */
+.auth-page .auth-error {
+  background: rgba(255, 50, 50, 0.25);
+  border-left: 4px solid #ff5c5c;
+  padding: 10px;
+  color: #ffdede;
+  border-radius: 6px;
+  margin-bottom: 15px;
+}
+
+/* Toast */
+.auth-page .auth-toast {
+  position: fixed;
+  bottom: 20px;
+  right: 20px;
+  background: #004b93;
+  padding: 14px 20px;
+  border-radius: 10px;
+  color: #fff;
+  font-weight: 600;
+  animation: fadeIn 0.4s ease;
+}
+
+/* ===========================
+   RESPONSIVE
+=========================== */
+@media (max-width: 480px) {
+  .auth-page .auth-card {
+    width: 95%;
+    padding: 25px 20px;
+  }
+}
+/* FORGOT PASSWORD PAGE */
+.forgot-wrapper {
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  padding-top: 40px;
+}
+
+.forgot-card {
+  width: 420px;
+  background: #ffffff;
+  padding: 35px;
+  border-radius: 16px;
+  box-shadow: 0px 4px 16px rgba(0, 0, 0, 0.12);
+  animation: fadeIn 0.3s ease;
+}
+
+.forgot-card h1 {
+  text-align: center;
+  font-size: 26px;
+  margin-bottom: 10px;
+  color: #333;
+}
+
+.forgot-step-title {
+  font-weight: 600;
+  font-size: 16px;
+  margin-bottom: 10px;
+  color: #444;
+}
+
+.forgot-form {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.forgot-input {
+  width: 100%;
+  padding: 12px;
+  border-radius: 8px;
+  border: 1px solid #ddd;
+  font-size: 15px;
+}
+
+.forgot-input:focus {
+  border-color: #4a47ff;
+  box-shadow: 0px 0px 4px rgba(74, 71, 255, 0.4);
+}
+
+.forgot-btn {
+  background: #4a47ff;
+  color: white;
+  padding: 12px;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  font-size: 16px;
+  font-weight: 600;
+  transition: 0.2s;
+}
+
+.forgot-btn:hover {
+  background: #3430d8;
+}
+
+.forgot-back {
+  margin-top: 10px;
+  text-align: center;
+  color: #555;
+  cursor: pointer;
+}
+
+.forgot-back:hover {
+  text-decoration: underline;
+}
+
+/* Messages */
+.forgot-msg {
+  margin-bottom: 15px;
+  padding: 12px;
+  background: #def1de;
+  color: #197d19;
+  border-left: 5px solid #1ea01e;
+  border-radius: 8px;
+  font-size: 14px;
+}
+
+.forgot-error {
+  background: #ffdddd;
+  color: #b30000;
+  border-left: 5px solid #ff2d2d;
+}
+
+/* Animation */
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(10px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+/* PASSWORD RESET STEP */
+.reset-card h2 {
+  text-align: center;
+  font-size: 22px;
+  margin-bottom: 10px;
+  color: #333;
+}
+
+.reset-form {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.reset-input {
+  width: 100%;
+  padding: 12px;
+  border-radius: 8px;
+  border: 1px solid #ddd;
+  font-size: 15px;
+}
+
+.reset-input:focus {
+  border-color: #4a47ff;
+  box-shadow: 0 0 4px rgba(74, 71, 255, 0.4);
+}
+
+.reset-btn {
+  background: #4a47ff;
+  color: white;
+  padding: 12px;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  font-size: 16px;
+}
+
+.reset-btn:hover {
+  background: #3330d2;
+}

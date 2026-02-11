@@ -1,0 +1,136 @@
+/* LAYOUT */
+.profile-layout {
+  display: flex;
+  min-height: 100vh;
+  background: #f3f5fa;
+  font-family: "Inter", sans-serif;
+}
+
+/* SIDEBAR */
+.sidebar {
+  width: 270px;
+  background: #1b2a4e;
+  padding: 30px 20px;
+  color: white;
+  text-align: center;
+  box-shadow: 4px 0 10px rgba(0,0,0,0.1);
+}
+
+.sidebar-photo {
+  width: 120px;
+  height: 120px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 4px solid #4e73df;
+  margin-bottom: 15px;
+}
+
+.upload-btn {
+  display: inline-block;
+  background: #4e73df;
+  padding: 8px 14px;
+  color: white;
+  border-radius: 8px;
+  font-size: 14px;
+  cursor: pointer;
+  margin-bottom: 10px;
+}
+
+.sidebar-name {
+  font-size: 22px;
+  font-weight: 600;
+  margin-top: 10px;
+}
+
+.sidebar-role {
+  font-size: 14px;
+  background: #4e73df;
+  padding: 4px 10px;
+  border-radius: 20px;
+  display: inline-block;
+  margin-top: 8px;
+}
+
+.sidebar-options {
+  margin-top: 30px;
+}
+
+.sidebar-btn {
+  width: 100%;
+  background: #2d3e6b;
+  border: none;
+  padding: 12px;
+  color: white;
+  border-radius: 10px;
+  cursor: pointer;
+  margin-bottom: 12px;
+  font-size: 15px;
+}
+
+.sidebar-btn:hover {
+  background: #3d4f7d;
+}
+
+.sidebar-btn.logout {
+  background: #d9534f;
+}
+
+.sidebar-btn.logout:hover {
+  background: #c9302c;
+}
+
+/* MAIN CONTENT */
+.main-content {
+  flex: 1;
+  padding: 40px;
+}
+
+.main-content h2 {
+  font-size: 26px;
+  margin-bottom: 20px;
+  color: #1b2a4e;
+}
+
+.profile-form {
+  background: white;
+  padding: 30px;
+  border-radius: 16px;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+}
+
+.profile-form label {
+  font-size: 14px;
+  font-weight: 600;
+  margin-top: 12px;
+  display: block;
+}
+
+.profile-form input {
+  width: 100%;
+  padding: 10px;
+  font-size: 15px;
+  border-radius: 8px;
+  border: 1px solid #cbd3e1;
+  margin-top: 5px;
+}
+
+.profile-form input:disabled {
+  background: #f0f2f7;
+  cursor: not-allowed;
+}
+
+.save-btn {
+  margin-top: 20px;
+  padding: 12px;
+  background: #1cc88a;
+  border: none;
+  width: 100%;
+  color: white;
+  border-radius: 12px;
+  font-size: 16px;
+  cursor: pointer;
+}
+
+.save-btn:hover {
+  background: #17a673;
+}

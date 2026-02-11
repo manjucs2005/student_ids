@@ -1,0 +1,84 @@
+/* src/pages/Dashboard/StudentDashboard/AttendancePage.css */
+
+.attendance-page.advanced {
+  padding: 22px;
+  font-family: "Inter", sans-serif;
+}
+
+.attendance-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: start;
+  gap: 18px;
+  margin-bottom: 18px;
+}
+
+.attendance-header h2 { font-size: 26px; margin: 0; color: #0b2a4a; }
+.attendance-header .sub { color: #556; margin-top: 6px; }
+
+.attendance-actions { display:flex; gap:8px; align-items:center; }
+.btn { padding: 9px 12px; border-radius:8px; border: none; cursor: pointer; background: #eef2ff; font-weight:600; }
+.btn.primary { background: #2563eb; color:white; box-shadow: 0 6px 16px rgba(37,99,235,0.15); }
+.btn.warn { background: #ffedd5; color: #b45309; }
+.btn.sm { padding:6px 8px; font-size:13px; }
+
+.counters { display:flex; gap:12px; margin-top:14px; margin-bottom:20px; flex-wrap:wrap; }
+.counter-card { background:white; padding:14px 16px; border-radius:12px; box-shadow: 0 6px 18px rgba(0,0,0,0.06); min-width:160px; }
+.counter-card .count { font-size:22px; font-weight:800; color:#102a43; }
+.counter-card .label { color:#334155; margin-top:6px; font-weight:700; }
+.counter-card .muted { color:#64748b; font-size:13px; margin-top:6px; }
+
+/* class overview */
+.class-overview .groups { display:flex; gap:12px; flex-wrap:wrap; margin-top:10px; }
+.group-card { background:white; padding:12px; border-radius:10px; box-shadow:0 6px 18px rgba(0,0,0,0.05); min-width:200px; }
+.g-title { font-weight:700; color:#0b2a4a; }
+.g-numbers { color:#475569; margin-top:6px; }
+
+/* heatmap */
+.heatmap-section { margin-top:20px; }
+.heatmap-controls { display:flex; gap:12px; align-items:center; margin-bottom:10px; }
+.heatmap-grid { display:grid; grid-template-columns: repeat(auto-fit, minmax(34px, 1fr)); gap:6px; }
+.heatcell { background:#f1f5f9; border-radius:8px; padding:6px; text-align:center; min-height:48px; display:flex; align-items:center; justify-content:center; }
+.heatcell.present { background: linear-gradient(90deg,#2a76ff,#10bcd5); color:white; }
+.heatcell.absent { background:#f8fafc; color:#64748b; }
+.heatcell .day { font-weight:700; font-size:12px; }
+
+/* summary */
+.summary-section { margin-top:18px; display:flex; gap:14px; align-items:flex-start; flex-wrap:wrap; }
+.summary-controls select { padding:8px 10px; border-radius:8px; border:1px solid #e6eefb; }
+.summary-card { background:white; padding:12px; border-radius:10px; box-shadow:0 6px 18px rgba(0,0,0,0.05); min-width:300px; }
+.report-actions { margin-top:10px; display:flex; gap:8px; }
+
+/* alerts */
+.alerts-section { margin-top:18px; }
+.alerts-list { display:flex; flex-direction:column; gap:8px; margin-top:8px; }
+.alert-item { background:#fff7f7; padding:10px; border-radius:8px; border-left:4px solid #ff7a7a; }
+.alert-type { font-weight:700; color:#b91c1c; }
+.alert-text { margin-top:6px; color:#4b5563; }
+.alert-time { margin-top:6px; color:#64748b; font-size:13px; }
+
+/* table */
+.table-section { margin-top:18px; }
+.attendance-table { margin-top:8px; overflow-x:auto; }
+table { width:100%; border-collapse:collapse; min-width:980px; background:white; border-radius:12px; overflow:hidden; box-shadow:0 6px 24px rgba(0,0,0,0.06); }
+thead { background:#0b2a4a; color:white; }
+thead th { padding:12px 14px; text-align:left; font-weight:700; }
+tbody td { padding:10px 12px; border-bottom:1px solid #eef2f7; vertical-align:middle; }
+.att-photo { width:48px; height:48px; object-fit:cover; border-radius:8px; border:1px solid #e6eefb; }
+
+/* status colors inside table */
+td { color:#0b2a4a; }
+td .status-on { color:#16a34a; font-weight:700; }
+td .status-late { color:#f97316; font-weight:700; }
+td .status-early { color:#ef4444; font-weight:700; }
+
+/* actions */
+td .btn { padding:6px 8px; margin-left:6px; border-radius:8px; font-size:13px; }
+.btn.danger { background:#f43f5e; color:white; }
+
+/* responsive */
+@media (max-width:900px) {
+  .heatmap-grid { grid-template-columns: repeat(auto-fit, minmax(28px, 1fr)); }
+  .counter-card { min-width: 140px; }
+  .summary-section { flex-direction:column; }
+}

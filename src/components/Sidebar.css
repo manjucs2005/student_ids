@@ -1,0 +1,139 @@
+/* WRAPPER TO ISOLATE ALL SIDEBAR STYLES */
+.sidebar-container {
+  width: 250px;
+  background: #0c1b2a;
+  color: white;
+  height: 100vh;
+  padding: 20px 15px;
+  display: flex;
+  flex-direction: column;
+  font-family: "Inter", sans-serif;
+  box-shadow: 5px 0 18px rgba(0,0,0,0.2);
+}
+
+/* -------------------------------
+   SIDEBAR HEADER (LOGO + TITLE)
+--------------------------------*/
+.sidebar-container .sidebar-header {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 28px;
+}
+
+.sidebar-container .logo {
+  font-size: 40px;
+}
+
+.sidebar-container h2 {
+  font-size: 18px;
+  margin: 0;
+}
+
+.sidebar-container p {
+  margin: 0;
+  font-size: 12px;
+  opacity: 0.6;
+}
+
+/* -------------------------------
+   USER BOX
+--------------------------------*/
+.sidebar-container .user-box {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  background: rgba(255,255,255,0.12);
+  padding: 12px;
+  border-radius: 10px;
+  margin-bottom: 25px;
+}
+
+.sidebar-container .avatar {
+  width: 45px;
+  height: 45px;
+  background: #2a76ff;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 22px;
+  border-radius: 50%;
+}
+
+.sidebar-container .uname {
+  font-weight: 600;
+}
+
+.sidebar-container .role {
+  font-size: 12px;
+  opacity: 0.7;
+}
+
+/* -------------------------------
+   MENU LINKS
+--------------------------------*/
+.sidebar-container .menu {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.sidebar-container .menu a {
+  text-decoration: none;
+  padding: 12px 14px;
+  border-radius: 10px;
+  color: white;
+  font-size: 15px;
+  display: block;
+  transition: 0.25s ease;
+  background: transparent;
+}
+
+.sidebar-container .menu a:hover {
+  background: rgba(255,255,255,0.18);
+}
+
+.sidebar-container .menu a.active {
+  background: #2a76ff;
+  box-shadow: 0 4px 10px rgba(42,118,255,0.4);
+}
+
+/* -------------------------------
+   LOGOUT BUTTON
+--------------------------------*/
+.sidebar-container .logout-btn {
+  margin-top: auto;
+  padding: 12px;
+  border-radius: 10px;
+  border: none;
+  background: #ff4444;
+  color: white;
+  cursor: pointer;
+  font-size: 15px;
+  transition: 0.25s;
+}
+
+.sidebar-container .logout-btn:hover {
+  background: #e63939;
+}
+
+/* -------------------------------
+   RESPONSIVE SIDEBAR
+--------------------------------*/
+@media (max-width: 700px) {
+  .sidebar-container {
+    width: 100%;
+    height: auto;
+    flex-direction: row;
+    overflow-x: auto;
+  }
+
+  .sidebar-container .menu {
+    flex-direction: row;
+    gap: 10px;
+  }
+
+  .sidebar-container .logout-btn {
+    min-width: 120px;
+  }
+}

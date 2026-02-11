@@ -1,0 +1,163 @@
+/* =====================================================
+   REGISTERED STUDENTS PAGE – MODERN PREMIUM UI
+===================================================== */
+
+.registered-page {
+  padding: 22px;
+  font-family: "Inter", sans-serif;
+  animation: fadeIn 0.35s ease-in-out;
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(12px); }
+  to   { opacity: 1; transform: translateY(0); }
+}
+
+/* ----------------------------
+   HEADER
+----------------------------- */
+.section-header h2 {
+  font-size: 30px;
+  font-weight: 700;
+  color: #102a43;
+}
+
+.section-header p {
+  color: #6c7a92;
+  font-size: 15px;
+  margin-top: 6px;
+}
+
+/* ----------------------------
+   EMPTY STATE
+----------------------------- */
+.empty-box {
+  background: #ffffff;
+  padding: 45px;
+  border-radius: 16px;
+  text-align: center;
+  color: #4c5a6b;
+  box-shadow: 0 6px 20px rgba(0,0,0,0.06);
+  margin-top: 32px;
+  border: 1px solid #e3e8ef;
+}
+
+/* ----------------------------
+   STUDENTS GRID
+----------------------------- */
+.students-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(270px, 1fr));
+  gap: 28px;
+  margin-top: 28px;
+}
+
+/* ----------------------------
+   STUDENT CARD
+----------------------------- */
+.student-card {
+  background: #fff;
+  padding: 20px;
+  border-radius: 18px;
+  border: 1px solid #e5e7eb;
+  box-shadow: 0 8px 20px rgba(0,0,0,0.05);
+  transition: 0.25s ease;
+}
+
+.student-card:hover {
+  transform: translateY(-6px) scale(1.02);
+  box-shadow: 0 14px 30px rgba(0,0,0,0.12);
+}
+
+/* ----------------------------
+   PHOTO
+----------------------------- */
+.student-photo {
+  width: 100%;
+  height: 210px;
+  object-fit: cover;
+  border-radius: 14px;
+  border: 1px solid #d6dbe3;
+  background-color: #f3f4f6;
+}
+
+/* ----------------------------
+   STUDENT INFO
+----------------------------- */
+.student-info {
+  margin-top: 16px;
+}
+
+.student-info h3 {
+  font-size: 20px;
+  font-weight: 700;
+  color: #1a2b4c;
+  margin-bottom: 6px;
+}
+
+.student-info p {
+  margin: 3px 0;
+  font-size: 14px;
+  color: #4b5563;
+  line-height: 1.4;
+}
+
+/* ----------------------------
+   ACTION BUTTONS
+----------------------------- */
+.action-buttons {
+  margin-top: 18px;
+  display: flex;
+  gap: 12px;
+}
+
+.view-btn,
+.delete-btn {
+  flex: 1;
+  padding: 10px 12px;
+  border-radius: 10px;
+  border: none;
+  font-weight: 600;
+  cursor: pointer;
+  font-size: 14px;
+  transition: 0.25s;
+}
+
+/* View Button */
+.view-btn {
+  background: #2563eb;
+  color: white;
+  box-shadow: 0 4px 10px rgba(37, 99, 235, 0.35);
+}
+
+.view-btn:hover {
+  background: #1d4ed8;
+}
+
+/* Delete Button */
+.delete-btn {
+  background: #ef4444;
+  color: white;
+  box-shadow: 0 4px 10px rgba(239, 68, 68, 0.32);
+}
+
+.delete-btn:hover {
+  background: #d62828;
+}
+
+/* ----------------------------
+   RESPONSIVE FIX
+----------------------------- */
+@media (max-width: 600px) {
+  .student-card {
+    padding: 18px;
+  }
+
+  .student-photo {
+    height: 180px;
+  }
+
+  .section-header h2 {
+    font-size: 26px;
+  }
+}

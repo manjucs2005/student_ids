@@ -1,0 +1,68 @@
+.scanner-container {
+  padding: 25px;
+  font-family: "Inter", sans-serif;
+}
+
+.scanner-tabs {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 15px;
+}
+
+.scanner-tabs button {
+  padding: 10px 16px;
+  border-radius: 10px;
+  border: none;
+  background: #e6e6e6;
+  cursor: pointer;
+  font-weight: 600;
+}
+
+.scanner-tabs .active {
+  background: #2a76ff;
+  color: white;
+}
+
+.scanner-box {
+  padding: 18px;
+  background: white;
+  border-radius: 14px;
+  box-shadow: 0 3px 10px rgba(0,0,0,0.1);
+}
+
+.scanner-video {
+  width: 100%;
+  border-radius: 12px;
+}
+
+.scan-btn {
+  background: #2a76ff;
+  color: white;
+  padding: 10px;
+  border: none;
+  margin-top: 10px;
+  border-radius: 10px;
+  cursor: pointer;
+}
+
+.scan-status {
+  text-align: center;
+  margin-top: 10px;
+  font-weight: bold;
+}
+
+.student-card {
+  margin-top: 20px;
+  display: flex;
+  gap: 15px;
+  background: #f7f9fc;
+  padding: 15px;
+  border-radius: 12px;
+}
+
+.student-photo {
+  width: 100px;
+  height: 100px;
+  border-radius: 12px;
+  object-fit: cover;
+}
